@@ -7,12 +7,21 @@
 	"items": [
 		
 			{
-				"id": "http://duaneharkness.micro.blog/2026/11/15/im-really-excited-for-my.html",
+				"id": "http://duaneharkness.micro.blog/2026/11/20/the-treadmill-cant-teach-me.html",
 				
-				"content_html": "<p>I&rsquo;m really excited for my upcoming Spanish immersion homestay in Guatemala in February. I&rsquo;ll be attending the <a href=\"ixchelschool.com\">Ixchel School</a> in Antigua, staying with a local host family, and speaking only Spanish for two weeks.</p>\n<p>#SpanishLearning  #Guatemala</p>\n",
-				"content_text": "I'm really excited for my upcoming Spanish immersion homestay in Guatemala in February. I'll be attending the [Ixchel School](ixchelschool.com) in Antigua, staying with a local host family, and speaking only Spanish for two weeks. \n\n#SpanishLearning  #Guatemala\n",
-				"date_published": "2026-11-15T05:05:06-08:00",
-				"url": "https://duaneharkness.com/2026/11/15/im-really-excited-for-my.html",
+				"content_html": "<p>The treadmill can&rsquo;t teach me to go downhill, so I&rsquo;ve added slow step-downs at the gym. Stand on a step, lower the other heel to the floor over three seconds, tap, and come back up. It&rsquo;s prep for my first hike in over 10 years.</p>\n<p>#HikingTraining #StrengthTraining</p>\n",
+				"content_text": "The treadmill can't teach me to go downhill, so I've added slow step-downs at the gym. Stand on a step, lower the other heel to the floor over three seconds, tap, and come back up. It's prep for my first hike in over 10 years.\n\n#HikingTraining #StrengthTraining\n",
+				"date_published": "2026-11-20T20:41:11-08:00",
+				"url": "https://duaneharkness.com/2026/11/20/the-treadmill-cant-teach-me.html",
+				"tags": ["Hiking"]
+			},
+			{
+				"id": "http://duaneharkness.micro.blog/2026/11/15/in-february-im-heading-to.html",
+				
+				"content_html": "<p>In February I&rsquo;m heading to Antigua, Guatemala, for two weeks of classes at the <a href=\"https://ixchelschool.com\">Ixchel School</a>. I&rsquo;ll live with a local host family and speak only Spanish the whole time. I&rsquo;m really excited.</p>\n<p>#SpanishLearning #Guatemala</p>\n",
+				"content_text": "In February I'm heading to Antigua, Guatemala, for two weeks of classes at the [Ixchel School](https://ixchelschool.com). I'll live with a local host family and speak only Spanish the whole time. I'm really excited.\n\n#SpanishLearning #Guatemala\n",
+				"date_published": "2026-11-15T05:22:26-08:00",
+				"url": "https://duaneharkness.com/2026/11/15/in-february-im-heading-to.html",
 				"tags": ["Travel","Spanish"]
 			},
 			{
