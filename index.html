@@ -24,6 +24,39 @@
 	
 	  <div class="h-entry">
 		
+			<h1><a href="https://duaneharkness.com/2026/11/27/a-spanish-practice-bot-in.html">A Spanish Practice Bot in Discord</a></h1>
+		
+
+		<a href="https://duaneharkness.com/2026/11/27/a-spanish-practice-bot-in.html" class="u-url"><time class="dt-published" datetime="2026-11-27 20:41:11 -0800">Nov 27, 2026</time></a>
+
+		<div class="e-content">
+			 <p>Every day at noon my AI agent starts a new thread in a Discord channel called #español, with a topic and three questions in Spanish. I answer by recording a voice message on my phone. Shortly after, I get back a transcript of what I said, a couple of corrections and a follow-up question.</p>
+<p>The agent is Hermes, which I <a href="https://duaneharkness.com/2026/11/26/an-ai-agent-on-my.html">set up on my spare laptop</a> this week. The first job I set up was for ham radio so for a second job I wanted to expand to one of my other interests.</p>
+<p>I&rsquo;ve been learning Spanish mostly by listening to Dreaming Spanish, and in February I&rsquo;m spending two weeks at a Spanish school in Antigua, Guatemala. What I want is the confidence to hold a conversation, and that takes speaking practice. I have tutor sessions twice a week, so this fills in the days between.</p>
+<p>The topics come from my tutor session plan which is a note in my Obsidian vault. This note has a table of vocabulary words, the ones my tutor gives me plus words I add myself. The bot works two or three of them into each day&rsquo;s questions, favoring the newest ones and bringing back an older one now and then. So a word I add today is one I&rsquo;ll have to say in a few days. My notes are stored on my main laptop and sync with the spare via Syncthing, so any changes I make show up for the bot within a couple of minutes.</p>
+<p>The speech-to-text runs on the spare laptop itself, using an open source model called faster-whisper. The transcript goes to the AI model (Claude Haiku 5.5), which writes the replies. It has a few rules to follow: keep the Spanish simple, correct at most two or three things, and put each corrected sentence in bold so I can say it out loud. It keeps asking follow-up questions until I say &ldquo;listo&rdquo; which is Spanish for &ldquo;ready&rdquo;. Then it finishes the session with a list of verbs to remember.</p>
+<p>The first test caught a real mistake right away. I said <em>trabajo</em> about my old job when it should have been <em>trabajaba</em>. It also caught a mistake I didn&rsquo;t make. The small speech model heard &ldquo;hay&rdquo; as &ldquo;a&rdquo; and &ldquo;listo&rdquo; as &ldquo;histo,&rdquo; and the bot then corrected the &ldquo;a&rdquo; as if it were my mistake. Switching to a larger speech model and giving it a short list of words to expect (my name, &ldquo;listo&rdquo; and so on) fixed it.</p>
+<p>The first scheduled run had a different problem. At noon the bot posted the day&rsquo;s questions, but I couldn&rsquo;t see them. It turns out Hermes opens each day&rsquo;s thread as a private Discord thread, and the only member was the bot. The fix was to have the first message start by mentioning me, which adds me to the thread and sends a notification to my phone.</p>
+<p>Each message to the model costs a few tenths of a cent, so a daily session shouldn&rsquo;t be more than dollar or two a month. So far the practice sessions have gone well, and I hope my speech improves as I continue to work with it.</p>
+
+		</div>
+	  </div>
+	
+	  <div class="h-entry">
+		
+
+		<a href="https://duaneharkness.com/2026/11/27/moved-my-film-ratings-from.html" class="u-url"><time class="dt-published" datetime="2026-11-27 00:10:28 -0800">Nov 27, 2026</time></a>
+
+		<div class="e-content">
+			 <p>Moved my 1,532 film ratings from Rate Your Music to Letterboxd. It&rsquo;s better set up for movies, and RYM stays for music.</p>
+<p>I&rsquo;m ConsumerComrade on Letterboxd: <a href="https://letterboxd.com/ConsumerComrade/">letterboxd.com/ConsumerC&hellip;</a></p>
+<p>#Letterboxd #RateYourMusic</p>
+
+		</div>
+	  </div>
+	
+	  <div class="h-entry">
+		
 			<h1><a href="https://duaneharkness.com/2026/11/26/an-ai-agent-on-my.html">An AI Agent on My Spare Laptop</a></h1>
 		
 
@@ -148,26 +181,13 @@
 		<a href="https://duaneharkness.com/2026/11/11/planning-a-hike-with-obsidian.html" class="u-url"><time class="dt-published" datetime="2026-11-11 04:03:06 -0800">Nov 11, 2026</time></a>
 
 		<div class="e-content">
-			 <p>I haven&rsquo;t hiked in more than 10 years. Now that I&rsquo;m getting back into shape, I want to change that. I also wanted to experiment with using Obsidian and Claude together, so I made getting back on the trail the test project.</p>
-<h2 id="the-goal">The goal</h2>
-<p>My first hike back is Twin Falls, near North Bend. It&rsquo;s about 2.6 miles round trip with roughly 500 feet of climbing. That&rsquo;s beyond my current fitness level but fairly easy to achieve, which is exactly what I wanted for a first goal. The bigger goal is Rattlesnake Ledge in the spring, which has more than twice the climbing.</p>
-<h2 id="the-setup">The setup</h2>
-<p>I set up a separate Obsidian vault just for hiking. At the top level is a <code>CLAUDE.md</code> file, which Claude reads at the start of every session. It tells Claude what it needs to know about me: my experience, my current workouts, which park passes I have, and what weather I&rsquo;m willing to hike in. It also says how I want help, like basing gear lists on the Ten Essentials and building up training gradually.</p>
-<p>The rest of the vault is a few folders:</p>
-<ul>
-<li><code>Trips/</code> has one note per planned hike, starting with Twin Falls.</li>
-<li><code>Gear/</code> has an inventory of what I own.</li>
-<li><code>Training/</code> has my training plan and gym routine.</li>
-<li>A workout note at the top level is where I log each session.</li>
-</ul>
-<p>The notes link to each other, so the training plan points to the Twin Falls note and the gym routine, and everything stays connected.</p>
-<h2 id="working-with-claude">Working with Claude</h2>
-<p>I started by giving Claude my current workout routine and asking for training advice. Then I expanded from there, adding my gear list and my short- and mid-range goals.</p>
-<p>Claude checked my gear against the Ten Essentials and listed what was missing, like a first aid kit, a warm hat and gloves, and an emergency blanket. It also kept the list grounded in what I already own instead of starting from scratch.</p>
-<p>Then it gave me a timeline. Twin Falls is in a December window, with go/no-go rules for the weather. After that come a few stepping-stone hikes, then Rattlesnake Ledge in the spring.</p>
-<p>It wasn&rsquo;t all smooth. My first instructions for the training plan were too vague, and I forgot to mention that I&rsquo;d moved my daily walk to a treadmill for the winter. It took a few rounds of back and forth with Claude to get the new plan worked out. Once it had the full picture, though, it all went pretty well.</p>
-<h2 id="whats-next">What&rsquo;s next</h2>
-<p>I&rsquo;ll log my daily training progress in the vault as I go. Once I&rsquo;ve done Twin Falls, hopefully in December, I&rsquo;ll post an update here.</p>
+			 <p>I haven&rsquo;t hiked in more than 10 years. Now that I&rsquo;m getting back into shape I want to change that, and I also wanted to try using Obsidian and Claude together, so getting back on the trail became the test project.</p>
+<p>My first hike back will be Twin Falls near North Bend. It&rsquo;s about 2.6 miles round trip with roughly 500 feet of climbing. That&rsquo;s a bit beyond my fitness right now but not by much, which is what I wanted for a first goal. The bigger goal is Rattlesnake Ledge in the spring, which has more than twice the climbing.</p>
+<p>I set up a separate Obsidian vault just for hiking. At the top is a <code>CLAUDE.md</code> file that Claude reads at the start of every session. It tells Claude what it needs to know about me (my experience, my current workouts, which park passes I have and what weather I&rsquo;m willing to hike in) and how I want help, like basing gear lists on the Ten Essentials and building up training gradually.</p>
+<p>The rest of the vault is a few folders: one note per planned hike, an inventory of the gear I own, my training plan and gym routine, and a log where I record each workout. The notes link to each other so everything stays connected.</p>
+<p>I started by giving Claude my workout routine and asking for training advice, then added my gear list and my short and mid-range goals. Claude checked my gear against the Ten Essentials and listed what was missing, like a first aid kit, a warm hat and gloves, and an emergency blanket. It kept the list grounded in what I already own instead of starting from scratch. Then it gave me a timeline: Twin Falls in a December window with go/no-go rules for the weather, a few stepping-stone hikes after that, then Rattlesnake Ledge in the spring.</p>
+<p>It wasn&rsquo;t all smooth. My first instructions for the training plan were too vague, and I forgot to mention I&rsquo;d moved my daily walk to a treadmill for the winter. It took a few rounds of back and forth to get the new plan worked out. Once Claude had the full picture though, it went pretty well.</p>
+<p>I&rsquo;ll log my training in the vault as I go, and once I&rsquo;ve done Twin Falls, hopefully in December, I&rsquo;ll post an update here.</p>
 
 		</div>
 	  </div>
@@ -180,14 +200,13 @@
 		<a href="https://duaneharkness.com/2026/11/09/why-microblog.html" class="u-url"><time class="dt-published" datetime="2026-11-09 08:56:41 -0800">Nov 9, 2026</time></a>
 
 		<div class="e-content">
-			 <p>I wanted a place to talk about my interests and share my opinions without the noise, ads, and intrusive data collection of mainstream social media. So far, micro.blog looks like the right fit.</p>
-<p>Years ago I had a <a href="https://duane-harkness.blogspot.com/">blog</a> on Blogspot, but that service has gone fallow, so I needed somewhere new to write.</p>
-<p>Heavyweight options like WordPress are great for professional blogs, but they&rsquo;re too much effort for what I want to do. Many microblogging services have the opposite problem. They make short, low-effort posts easy, but they don&rsquo;t allow for the occasional longer, more thoughtful post. I want room for both.</p>
-<p>I&rsquo;m also a fan of open systems, so I&rsquo;d rather be on something open and decentralized. That means use of open standards like RSS and JSON Feed, full content and domain ownership, and implementation of the W3C ActivityPub standard. After a quick survey, micro.blog seemed like a good fit.</p>
-<p>There&rsquo;s one obvious downside. The user base is pretty small compared to mainstream platforms like Substack or Medium. That&rsquo;s fine with me, because I&rsquo;m not going for maximum exposure. If my friends, family, and search engines can find me, that&rsquo;s enough.</p>
-<p>Setting it up was fairly straightforward, though I did ask my AI assistant for help with several settings. I also decided to write and publish my drafts from Obsidian, which took a bit longer to set up since I didn&rsquo;t have it installed.</p>
-<p>One thing confused me for a while: how to try out a post without it going live. Micro.blog does set up a test blog for you, at <code>your-blog-name-preview.micro.blog</code>, but it turns out you can&rsquo;t post to it. It&rsquo;s only useful for trying out design changes. To try a post without anyone seeing it, I save it as a draft first.</p>
-<p>So what will I actually write about? Whatever I&rsquo;m into at the moment. That includes listening to and making music, commenting on current events, birding, learning Spanish, travel, and working on software projects for fun. Some of it will be quick posts, and some will be longer pieces like this one.</p>
+			 <p>I wanted a place to talk about my interests and share my opinions without the noise, ads and data collection of mainstream social media. So far micro.blog looks like the right fit.</p>
+<p>Years ago I had a <a href="https://duane-harkness.blogspot.com/">blog</a> on Blogspot, but that service has pretty much gone fallow, so I needed somewhere new to write. WordPress is great for professional blogs but it&rsquo;s too much work for what I want to do. A lot of microblogging services have the opposite problem. They make short posts easy but don&rsquo;t leave room for the occasional longer one. I want both.</p>
+<p>I&rsquo;m also a fan of open systems, so I&rsquo;d rather be on something open and decentralized. That means open standards like RSS and JSON Feed, owning my content and domain, and support for ActivityPub (the standard Mastodon uses). After a quick look around, micro.blog fit.</p>
+<p>The obvious downside is that the user base is pretty small compared to Substack or Medium. That&rsquo;s fine with me. I&rsquo;m not going for maximum exposure, and if my friends, family and search engines can find me that&rsquo;s enough.</p>
+<p>Setup was fairly straightforward, though I did ask my AI assistant for help with several settings. I also decided to write and publish from Obsidian, which took a bit longer since I didn&rsquo;t have it installed.</p>
+<p>One thing confused me for a while: how to try out a post without it going live. Micro.blog sets up a test blog for you at <code>your-blog-name-preview.micro.blog</code>, but it turns out you can&rsquo;t post to it. It&rsquo;s only for trying out design changes. To try a post without anyone seeing it, I save it as a draft first.</p>
+<p>So what will I write about? Whatever I&rsquo;m into at the moment. Right now that&rsquo;s listening to and making music, current events, birding, learning Spanish, travel and software projects I do for fun. Some posts will be quick and some will be longer pieces like this one.</p>
 
 		</div>
 	  </div>
